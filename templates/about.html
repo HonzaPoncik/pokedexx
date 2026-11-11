@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block title %}O aplikaci | PokéDex{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center my-4">
+    <div class="col-lg-10">
+        <!-- Hlavní karta -->
+        <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+            <!-- Záhlaví karty -->
+            <div class="card-header bg-danger text-white p-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <h2 class="mb-1 fw-bold"><i class="bi bi-info-circle-fill me-2"></i> O aplikaci PokéDex</h2>
+                    <p class="mb-0 text-white-50">Váš interaktivní průvodce světem Pokémonů</p>
+                </div>
+                <span class="badge bg-warning text-dark fs-6 px-3 py-2 rounded-pill shadow-sm fw-bold">v1.0</span>
+            </div>
+
+            <div class="card-body p-4 p-md-5">
+                <!-- Úvodní popis -->
+                <section class="mb-5">
+                    <h4 class="text-danger fw-bold border-bottom pb-2"><i class="bi bi-compass me-2"></i>Co je PokéDex?</h4>
+                    <p class="fs-5 text-secondary">
+                        Tato webová aplikace slouží jako moderní digitální encyklopedie pro všechny trenéry a fanoušky Pokémonů.
+                        Umožňuje pohodlně procházet Pokémony napříč všemi generacemi, zkoumat jejich detailní vlastnosti, typy a bojové statistiky v přehledném a responzivním rozhraní.
+                    </p>
+                </section>
+
+                <!-- Hlavní funkce -->
+                <section class="mb-5">
+                    <h4 class="text-danger fw-bold border-bottom pb-2"><i class="bi bi-star-fill me-2"></i>Hlavní funkce aplikace</h4>
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded-3 bg-light h-100">
+                                <h5 class="fw-bold text-dark"><i class="bi bi-search text-danger me-2"></i>Rychlé vyhledávání</h5>
+                                <p class="mb-0 text-muted">Zadejte jméno nebo ID číslo Pokémona v navigaci a okamžitě získejte jeho kompletní profil.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded-3 bg-light h-100">
+                                <h5 class="fw-bold text-dark"><i class="bi bi-bar-chart-fill text-danger me-2"></i>Bojové statistiky</h5>
+                                <p class="mb-0 text-muted">Prohlížejte přesné hodnoty HP, útoku, obrany, rychlosti a unikátních schopností.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded-3 bg-light h-100">
+                                <h5 class="fw-bold text-dark"><i class="bi bi-collection-fill text-danger me-2"></i>Dynamická paginace</h5>
+                                <p class="mb-0 text-muted">Pohodlné procházení celým katalogem Pokémonů s automatickým stránkováním po 12 položkách.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border rounded-3 bg-light h-100">
+                                <h5 class="fw-bold text-dark"><i class="bi bi-phone-fill text-danger me-2"></i>Pokémon Design & Responzivita</h5>
+                                <p class="mb-0 text-muted">Vzhled stylizovaný do ikonického Pokéballu, který funguje skvěle na PC, tabletu i mobilu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+{% endblock %}

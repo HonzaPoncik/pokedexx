@@ -1,0 +1,107 @@
+/* Barvy pro jednotlivé typy Pokémonů */
+.bg-type-grass    { background-color: #78C850 !important; color: white; }
+.bg-type-fire     { background-color: #F08030 !important; color: white; }
+.bg-type-water    { background-color: #6890F0 !important; color: white; }
+.bg-type-bug      { background-color: #A8B820 !important; color: white; }
+.bg-type-normal   { background-color: #A8A878 !important; color: white; }
+.bg-type-poison   { background-color: #A040A0 !important; color: white; }
+.bg-type-electric { background-color: #F8D030 !important; color: #333; }
+.bg-type-ground   { background-color: #E0C068 !important; color: white; }
+.bg-type-fairy    { background-color: #EE99AC !important; color: white; }
+.bg-type-psychic  { background-color: #F85888 !important; color: white; }
+/* ==========================================================================
+   POKÉMON NAVBAR STYLY
+   ========================================================================== */
+
+/* Hlavní lišta s gradientem a spodním černým předělem Pokéballu */
+.pokemon-navbar {
+    background: linear-gradient(135deg, #ee1515 0%, #b30000 100%) !important;
+    border-bottom: 4px solid #222224;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* Vlastní ikonka Pokéballu vytvořená v CSS */
+.pokeball-icon {
+    width: 32px;
+    height: 32px;
+    background: #ffffff;
+    border: 3px solid #222224;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    transition: transform 0.5s ease-in-out;
+}
+
+.brand-pokemon:hover .pokeball-icon {
+    transform: rotate(360deg);
+}
+
+.pokeball-icon::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: #ee1515;
+    border-bottom: 2px solid #222224;
+}
+
+.pokeball-center {
+    width: 10px;
+    height: 10px;
+    background: #ffffff;
+    border: 2px solid #222224;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    box-shadow: 0 0 0 2px #ffffff;
+}
+
+/* Odkazy v navigační liště */
+.pokemon-nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 8px 16px !important;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+}
+
+.pokemon-nav-link:hover {
+    color: #ffde00 !important; /* Pikachu žlutá */
+    background-color: rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Stylování vyhledávacího pole */
+.pokemon-search-input {
+    border-radius: 25px 0 0 25px !important;
+    border: 2px solid #222224;
+    border-right: none;
+    padding-left: 18px;
+    font-size: 0.95rem;
+}
+
+.pokemon-search-input:focus {
+    box-shadow: none;
+    border-color: #222224;
+}
+
+/* Tlačítko hledání */
+.pokemon-search-btn {
+    border-radius: 0 25px 25px 0 !important;
+    border: 2px solid #222224;
+    border-left: none;
+    background-color: #ffde00 !important;
+    transition: all 0.2s ease;
+}
+
+.pokemon-search-btn:hover {
+    background-color: #e6c800 !important;
+    transform: scale(1.03);
+}

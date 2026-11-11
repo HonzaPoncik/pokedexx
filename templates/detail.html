@@ -1,10 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends 'base.html' %}
 
-</body>
-</html>
+{% block title %}{{ pokemon.name|capitalize }} | Detail{% endblock %}
+
+{% block content %}
+<a href="{{ url_for('index') }}" class="btn btn-outline-secondary mb-3">&larr; Zpět</a>
+
+<div class="card shadow-sm border-0">
+    <div class="row g-0">
+        <div class="col-md-5 bg-light text-center p-4">
+            <img src="{{ pokemon.sprites.other['official-artwork'].front_default or pokemon.sprites.front_default }}"
+                 class="img-fluid"
+                 alt="{{ pokemon.name }}"
+                 style="max-height: 250px;">
+            <h2 class="text-capitalize mt-3 fw-bold">{{ pokemon.name }}</h2>
+            <span class="badge bg-secondary fs-6">#{{ "%03d"|format(pokemon.id) }}</span>
+        </div>
+        <div class="col-md-7 p-4">
+            <h4>Statistiky</h4>
+            {% for stat in pokemon.stats %}
+                <div class="mb-2">
+                    <small class="text-capitalize fw-bold">{{ stat.stat.name }}: {{ stat.base_stat }}</small>
+                    <div class="progress" style="height: 10px;">
+                        <div class="progress-bar bg-danger" style="width: {{ (stat.base_stat / 255) * 100 }}%;"></div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,10 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends 'base.html' %}
 
-</body>
-</html>
+{% block title %}Hlavní stránka | PokéDex{% endblock %}
+
+{% block content %}
+<h2 class="mb-4"><i class="bi bi-grid-3x3-gap-fill text-danger"></i> Seznam Pokémonů</h2>
+
+<div class="row">
+    {% for pokemon in pokemons %}
+        <!-- Použití komponenty karty pro každého Pokémona -->
+        {% include 'components/pokemon_card.html' %}
+    {% else %}
+        <p class="text-muted">Žádní Pokémoni nebyli nalezeni.</p>
+    {% endfor %}
+</div>
+{% endblock %}

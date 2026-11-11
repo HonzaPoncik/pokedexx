@@ -1,0 +1,44 @@
+<!-- POKÉMON NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark pokemon-navbar shadow">
+    <div class="container">
+        <!-- Logo s animovanou Pokéball ikonou -->
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold fs-4 brand-pokemon" href="/">
+            <div class="pokeball-icon">
+                <div class="pokeball-center"></div>
+            </div>
+            <span>Poké<span class="text-warning">Dex</span></span>
+        </a>
+
+        <!-- Mobilní tlačítko pro rozbalení menu -->
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#pokemonNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu a Vyhledávání -->
+        <div class="collapse navbar-collapse" id="pokemonNavbar">
+            <!-- Odkazy na stránky -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3 gap-1">
+                <li class="nav-item">
+                    <a class="nav-link pokemon-nav-link" href="/">
+                        <i class="bi bi-house-door-fill me-1"></i> Úvodní stránka
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link pokemon-nav-link" href="/about">
+                        <i class="bi bi-info-circle-fill me-1"></i> O aplikaci
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Vyhledávání -->
+            <form class="d-flex search-pokemon-form mt-2 mt-lg-0" action="/search" method="GET">
+                <div class="input-group">
+                    <input class="form-control pokemon-search-input" type="search" name="q" placeholder="Jméno nebo ID..." required>
+                    <button class="btn btn-warning pokemon-search-btn text-dark fw-bold" type="submit">
+                        <i class="bi bi-search me-1"></i> Hledat
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</nav>

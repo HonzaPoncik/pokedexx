@@ -1,0 +1,1 @@
+console.log("PokéDex načten z PyCharmu!");

@@ -1,0 +1,26 @@
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+    <div class="card h-100 border-0 shadow-sm text-center">
+        <span class="position-absolute top-0 start-0 m-2 badge bg-secondary">
+            #{{ "%03d"|format(pokemon.id) }}
+        </span>
+        <div class="p-3 bg-light">
+            <img src="{{ pokemon.sprites.other['official-artwork'].front_default or pokemon.sprites.front_default }}"
+                 class="card-img-top"
+                 alt="{{ pokemon.name }}"
+                 style="max-height: 150px; object-fit: contain;">
+        </div>
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-capitalize fw-bold">{{ pokemon.name }}</h5>
+            <div class="mb-3">
+                {% for t in pokemon.types %}
+                    <span class="badge bg-type-{{ t.type.name }} me-1">
+                        {{ t.type.name|upper }}
+                    </span>
+                {% endfor %}
+            </div>
+            <a href="{{ url_for('detail', name_or_id=pokemon.name) }}" class="btn btn-outline-danger mt-auto rounded-pill">
+                Detail
+            </a>
+        </div>
+    </div>
+</div>
