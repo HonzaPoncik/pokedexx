@@ -67,10 +67,13 @@ def search():
 def about():
     """Stránka O aplikaci"""
     return render_template("about.html")
-
+@app.route("admin")
+def admin():
+    return render_template("admin.html")
 
 if __name__ == "__main__":
     # Vývojářský režim v PyCharmu
     app.run(debug=True)
+
 
 
