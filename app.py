@@ -72,6 +72,10 @@ def admin():
 
     return render_template("admin.html")
 
+from auth import auth_bp
+
+app.register_blueprint(auth_bp)
+
 if __name__ == "__main__":
     # Vývojářský režim v PyCharmu
     app.run(debug=True)
