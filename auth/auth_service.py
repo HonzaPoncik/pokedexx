@@ -1,3 +1,8 @@
+
+from se
+from werkzeug.security import generate_password_hash
+
+
 class AuthService:
     def __init__(self, uzivatele):
         self.uzivatele = uzivatele
@@ -24,3 +29,12 @@ class AuthService:
             if uzivatel.id == id:
                 return uzivatel
         return None
+    db = get_db()
+    password_hash = generate_password_hash(heslo)
+
+    sql = """INSERT INTO uzivatele (jmeno,prijmeni,email, nickname, heslo) 
+             VALUES (?, ?, ?, ?)
+          ON CONFLICT (jmeno) DO NOTHING"""
+
+    with db:
+        kurzor = db.execute(sql, (jmeno, prijmeni, email, nickname, password_hash)).fetchone()
